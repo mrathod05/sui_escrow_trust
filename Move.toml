@@ -1,0 +1,13 @@
+[package]
+name = "sui_escrow_trust"
+edition = "2024"         # edition = "legacy" to use legacy (pre-2024) Move
+# license = ""           # e.g., "MIT", "GPL", "Apache 2.0"
+# authors = ["..."]      # e.g., ["Joe Smith (joesmith@noemail.com)", "John Snow (johnsnow@noemail.com)"]
+
+[dependencies]
+
+[addresses]
+sui_escrow_trust="0x08c382bdd0ca9d42e59965f405c0c9a6b1284d9c753af4e87defcf6a94e8871b"
+
+# Read more about the package management system options:
+# https://docs.sui.io/guides/developer/sui-101/move-package-management
